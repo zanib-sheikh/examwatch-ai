@@ -1,0 +1,11 @@
+{
+  "room_id": "ROOM-101",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "seats": [
+    {"seat_id": "A1", "x1": 80, "y1": 120, "x2": 300, "y2": 300, "student_roll_no": "302-221129"},
+    {"seat_id": "A2", "x1": 340, "y1": 120, "x2": 560, "y2": 300, "student_roll_no": "302-221130"},
+    {"seat_id": "B1", "x1": 80, "y1": 340, "x2": 300, "y2": 560, "student_roll_no": "302-221131"},
+    {"seat_id": "B2", "x1": 340, "y1": 340, "x2": 560, "y2": 560, "student_roll_no": "302-221132"}
+  ]
+}
